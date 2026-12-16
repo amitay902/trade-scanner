@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T10:21:48+00:00",
- "scan_date": "2026-12-15",
- "universe_size": 1657,
- "analyzed": 1654,
+ "generated_at": "2026-12-16T06:09:27+00:00",
+ "scan_date": "2026-12-16",
+ "universe_size": 1652,
+ "analyzed": 1649,
  "picks": [
   "AMRX",
   "EHC",
@@ -11,19 +11,13 @@
   "MANH",
   "RRC"
  ],
- "new_picks": [
-  "EHC",
-  "KDP",
-  "KO",
-  "MANH",
-  "RRC"
- ],
+ "new_picks": [],
  "candidates": [
   {
    "ticker": "KO",
    "name": "Coca-Cola Company (The) Common Stock",
    "sector": "Consumer Staples",
-   "cap": 401883716136.0,
+   "cap": 401625601996.0,
    "price": 93.43,
    "rsi": 42.3,
    "atr_pct": 0.0181,
@@ -31,7 +25,7 @@
    "sma50_dist": -0.0043,
    "sma200_dist": 0.1105,
    "hi52_dist": -0.0556,
-   "dollar_vol": 1960877434,
+   "dollar_vol": 1960973200,
    "channel": {
     "lookback": 110,
     "r2": 0.782,
@@ -89,7 +83,7 @@
     93.43
    ],
    "earnings_date": "2027-02-09",
-   "days_to_earnings": 56,
+   "days_to_earnings": 55,
    "target_mean": 100.64,
    "is_pick": true
   },
@@ -97,7 +91,7 @@
    "ticker": "MANH",
    "name": "Manhattan Associates Inc. Common Stock",
    "sector": "Technology",
-   "cap": 13936596177.0,
+   "cap": 13700284272.0,
    "price": 240.07,
    "rsi": 41.0,
    "atr_pct": 0.0322,
@@ -163,7 +157,7 @@
     240.07
    ],
    "earnings_date": "2027-02-02",
-   "days_to_earnings": 49,
+   "days_to_earnings": 48,
    "target_mean": 284.36365,
    "is_pick": true
   },
@@ -171,7 +165,7 @@
    "ticker": "KDP",
    "name": "Keurig Dr Pepper Inc. Common Stock",
    "sector": "Consumer Staples",
-   "cap": 47068467110.0,
+   "cap": 46083412749.0,
    "price": 32.97,
    "rsi": 37.5,
    "atr_pct": 0.031,
@@ -237,7 +231,7 @@
     32.97
    ],
    "earnings_date": "2027-02-23",
-   "days_to_earnings": 70,
+   "days_to_earnings": 69,
    "target_mean": 38.775,
    "is_pick": true
   },
@@ -245,7 +239,7 @@
    "ticker": "EHC",
    "name": "Encompass Health Corporation Common Stock",
    "sector": "Health Care",
-   "cap": 12757050926.0,
+   "cap": 12288020056.0,
    "price": 130.01,
    "rsi": 41.1,
    "atr_pct": 0.0262,
@@ -311,7 +305,7 @@
     130.01
    ],
    "earnings_date": "2027-02-04",
-   "days_to_earnings": 51,
+   "days_to_earnings": 50,
    "target_mean": 156.08333,
    "is_pick": true
   },
@@ -319,7 +313,7 @@
    "ticker": "AMRX",
    "name": "Amneal Pharmaceuticals Inc. Class A Common Stock",
    "sector": "Health Care",
-   "cap": 7278341846.0,
+   "cap": 7142460883.0,
    "price": 20.91,
    "rsi": 43.0,
    "atr_pct": 0.0372,
@@ -385,7 +379,7 @@
     20.91
    ],
    "earnings_date": "2027-02-26",
-   "days_to_earnings": 73,
+   "days_to_earnings": 72,
    "target_mean": 26.0,
    "is_pick": true
   },
@@ -393,7 +387,7 @@
    "ticker": "FDS",
    "name": "FactSet Research Systems Inc. Common Stock",
    "sector": "Technology",
-   "cap": 10585546083.0,
+   "cap": 10270586144.0,
    "price": 299.97,
    "rsi": 38.5,
    "atr_pct": 0.0367,
@@ -459,8 +453,8 @@
     299.97
    ],
    "earnings_date": "2026-12-17",
-   "days_to_earnings": 2,
-   "target_mean": 314.75,
+   "days_to_earnings": 1,
+   "target_mean": 315.41177,
    "earnings_soon": true,
    "is_pick": false
   },
@@ -468,7 +462,7 @@
    "ticker": "RRC",
    "name": "Range Resources Corporation Common Stock",
    "sector": "Energy",
-   "cap": 11137703957.0,
+   "cap": 10621247269.0,
    "price": 47.64,
    "rsi": 42.5,
    "atr_pct": 0.0323,
@@ -534,7 +528,7 @@
     47.64
    ],
    "earnings_date": "2027-02-23",
-   "days_to_earnings": 70,
+   "days_to_earnings": 69,
    "target_mean": 55.05263,
    "is_pick": true
   },
@@ -542,7 +536,7 @@
    "ticker": "PAYC",
    "name": "Paycom Software Inc. Common Stock",
    "sector": "Technology",
-   "cap": 10772546703.0,
+   "cap": 10739896481.0,
    "price": 239.0,
    "rsi": 42.2,
    "atr_pct": 0.0402,
@@ -608,7 +602,7 @@
     239.0
    ],
    "earnings_date": "2027-02-10",
-   "days_to_earnings": 57,
+   "days_to_earnings": 56,
    "target_mean": 272.625,
    "is_pick": false
   },
@@ -616,7 +610,7 @@
    "ticker": "GHC",
    "name": "Graham Holdings Company Common Stock",
    "sector": "Real Estate",
-   "cap": 5002042946.0,
+   "cap": 4784786663.0,
    "price": 1197.65,
    "rsi": 40.4,
    "atr_pct": 0.0281,
@@ -682,7 +676,7 @@
     1197.65
    ],
    "earnings_date": "2027-02-24",
-   "days_to_earnings": 71,
+   "days_to_earnings": 70,
    "target_mean": 1100.0,
    "is_pick": false
   },
@@ -690,7 +684,7 @@
    "ticker": "DHR",
    "name": "Danaher Corporation Common Stock",
    "sector": "Industrials",
-   "cap": 157400949240.0,
+   "cap": 156106452540.0,
    "price": 223.59,
    "rsi": 44.4,
    "atr_pct": 0.0257,
@@ -756,7 +750,7 @@
     223.59
    ],
    "earnings_date": "2027-01-27",
-   "days_to_earnings": 43,
+   "days_to_earnings": 42,
    "target_mean": 262.5909,
    "is_pick": false
   },
@@ -764,7 +758,7 @@
    "ticker": "PFE",
    "name": "Pfizer Inc. Common Stock",
    "sector": "Health Care",
-   "cap": 159253913300.0,
+   "cap": 151616109298.0,
    "price": 27.96,
    "rsi": 42.9,
    "atr_pct": 0.0222,
@@ -830,7 +824,7 @@
     27.96
    ],
    "earnings_date": "2027-02-02",
-   "days_to_earnings": 49,
+   "days_to_earnings": 48,
    "target_mean": 30.375,
    "is_pick": false
   },
@@ -838,7 +832,7 @@
    "ticker": "TSCO",
    "name": "Tractor Supply Company Common Stock",
    "sector": "Consumer Discretionary",
-   "cap": 18274536836.0,
+   "cap": 17792263304.0,
    "price": 35.24,
    "rsi": 43.2,
    "atr_pct": 0.0378,
@@ -904,7 +898,7 @@
     35.24
    ],
    "earnings_date": "2027-01-28",
-   "days_to_earnings": 44,
+   "days_to_earnings": 43,
    "target_mean": 37.39286,
    "is_pick": false
   },
@@ -912,7 +906,7 @@
    "ticker": "FAST",
    "name": "Fastenal Company Common Stock",
    "sector": "Consumer Discretionary",
-   "cap": 59476109138.0,
+   "cap": 58879512364.0,
    "price": 51.83,
    "rsi": 44.4,
    "atr_pct": 0.0243,
@@ -978,7 +972,7 @@
     51.83
    ],
    "earnings_date": "2027-01-19",
-   "days_to_earnings": 35,
+   "days_to_earnings": 34,
    "target_mean": 50.91538,
    "is_pick": false
   },
@@ -986,7 +980,7 @@
    "ticker": "AVNT",
    "name": "Avient Corporation Common Stock",
    "sector": "Industrials",
-   "cap": 3929474156.0,
+   "cap": 3799195069.0,
    "price": 42.82,
    "rsi": 43.7,
    "atr_pct": 0.033,
@@ -1052,7 +1046,7 @@
     42.82
    ],
    "earnings_date": "2027-02-18",
-   "days_to_earnings": 65,
+   "days_to_earnings": 64,
    "target_mean": 53.125,
    "is_pick": false
   },
@@ -1060,7 +1054,7 @@
    "ticker": "SUNB",
    "name": "Sunbelt Rentals Holdings Inc. Common Stock",
    "sector": "Consumer Discretionary",
-   "cap": 31303131525.0,
+   "cap": 31380938890.0,
    "price": 76.43,
    "rsi": 43.7,
    "atr_pct": 0.0425,
@@ -1126,15 +1120,15 @@
     76.43
    ],
    "earnings_date": "2027-03-10",
-   "days_to_earnings": 85,
-   "target_mean": 91.71333,
+   "days_to_earnings": 84,
+   "target_mean": 92.31333,
    "is_pick": false
   },
   {
    "ticker": "MDT",
    "name": "Medtronic plc. Ordinary Shares",
    "sector": "Health Care",
-   "cap": 114484005923.0,
+   "cap": 115649081505.0,
    "price": 93.36,
    "rsi": 44.3,
    "atr_pct": 0.028,
@@ -1200,7 +1194,7 @@
     93.36
    ],
    "earnings_date": "2027-02-23",
-   "days_to_earnings": 70,
+   "days_to_earnings": 69,
    "target_mean": 108.07143,
    "is_pick": false
   },
@@ -1208,7 +1202,7 @@
    "ticker": "CROX",
    "name": "Crocs Inc. Common Stock",
    "sector": "Consumer Discretionary",
-   "cap": 6672197691.0,
+   "cap": 6503472297.0,
    "price": 145.92,
    "rsi": 38.9,
    "atr_pct": 0.0412,
@@ -1274,7 +1268,7 @@
     145.92
    ],
    "earnings_date": "2027-02-11",
-   "days_to_earnings": 58,
+   "days_to_earnings": 57,
    "target_mean": 166.75,
    "is_pick": false
   },
@@ -1282,7 +1276,7 @@
    "ticker": "OCTV",
    "name": "Octave Intelligence plc Class B Ordinary Shares",
    "sector": "Technology",
-   "cap": 5425127695.0,
+   "cap": 5392915161.0,
    "price": 20.2,
    "rsi": 39.4,
    "atr_pct": 0.043,
@@ -1348,7 +1342,7 @@
     20.2
    ],
    "earnings_date": "2027-02-25",
-   "days_to_earnings": 72,
+   "days_to_earnings": 71,
    "target_mean": 23.92857,
    "is_pick": false
   },
@@ -1356,7 +1350,7 @@
    "ticker": "AIZ",
    "name": "Assurant Inc. Common Stock",
    "sector": "Finance",
-   "cap": 14755874101.0,
+   "cap": 14510049178.0,
    "price": 300.73,
    "rsi": 38.6,
    "atr_pct": 0.0207,
@@ -1422,7 +1416,7 @@
     300.73
    ],
    "earnings_date": "2027-02-09",
-   "days_to_earnings": 56,
+   "days_to_earnings": 55,
    "target_mean": 357.83334,
    "is_pick": false
   },
@@ -1430,7 +1424,7 @@
    "ticker": "KMB",
    "name": "Kimberly-Clark Corporation Common Stock",
    "sector": "Consumer Discretionary",
-   "cap": 64110660054.0,
+   "cap": 63607446296.0,
    "price": 104.47,
    "rsi": 44.1,
    "atr_pct": 0.025,
@@ -1496,51 +1490,55 @@
     104.47
    ],
    "earnings_date": "2027-02-02",
-   "days_to_earnings": 49,
+   "days_to_earnings": 48,
    "target_mean": 118.05882,
    "is_pick": false
   }
  ],
  "quotes": {
-  "AIZ": {
-   "price": 300.73,
-   "prev_close": 300.1
-  },
-  "C": {
-   "price": 106.32,
-   "prev_close": 107.68
-  },
-  "CROX": {
-   "price": 145.92,
-   "prev_close": 153.76
-  },
-  "GHC": {
-   "price": 1197.65,
-   "prev_close": 1194.86
-  },
-  "DHR": {
-   "price": 223.59,
-   "prev_close": 222.37
-  },
-  "PFE": {
-   "price": 27.96,
-   "prev_close": 27.82
-  },
-  "AVNT": {
-   "price": 42.82,
-   "prev_close": 43.1
-  },
-  "SUNB": {
-   "price": 76.43,
-   "prev_close": 78.4
+  "KDP": {
+   "price": 32.97,
+   "prev_close": 32.94
   },
   "MANH": {
    "price": 240.07,
    "prev_close": 244.01
   },
+  "AVNT": {
+   "price": 42.82,
+   "prev_close": 43.1
+  },
+  "KMB": {
+   "price": 104.47,
+   "prev_close": 104.65
+  },
+  "AIZ": {
+   "price": 300.73,
+   "prev_close": 300.1
+  },
   "KO": {
    "price": 93.43,
    "prev_close": 94.18
+  },
+  "AMRX": {
+   "price": 20.91,
+   "prev_close": 20.89
+  },
+  "C": {
+   "price": 106.32,
+   "prev_close": 107.68
+  },
+  "MDT": {
+   "price": 93.36,
+   "prev_close": 91.3
+  },
+  "OCTV": {
+   "price": 20.2,
+   "prev_close": 20.17
+  },
+  "GHC": {
+   "price": 1197.65,
+   "prev_close": 1194.86
   },
   "FAST": {
    "price": 51.83,
@@ -1550,21 +1548,21 @@
    "price": 299.97,
    "prev_close": 308.14
   },
-  "AMRX": {
-   "price": 20.91,
-   "prev_close": 20.89
-  },
   "EHC": {
    "price": 130.01,
    "prev_close": 132.02
   },
-  "KDP": {
-   "price": 32.97,
-   "prev_close": 32.94
+  "DHR": {
+   "price": 223.59,
+   "prev_close": 222.37
   },
-  "KMB": {
-   "price": 104.47,
-   "prev_close": 104.65
+  "TSCO": {
+   "price": 35.24,
+   "prev_close": 35.41
+  },
+  "PFE": {
+   "price": 27.96,
+   "prev_close": 27.82
   },
   "RRC": {
    "price": 47.64,
@@ -1574,17 +1572,13 @@
    "price": 239.0,
    "prev_close": 244.16
   },
-  "OCTV": {
-   "price": 20.2,
-   "prev_close": 20.17
+  "SUNB": {
+   "price": 76.43,
+   "prev_close": 78.4
   },
-  "MDT": {
-   "price": 93.36,
-   "prev_close": 91.3
-  },
-  "TSCO": {
-   "price": 35.24,
-   "prev_close": 35.41
+  "CROX": {
+   "price": 145.92,
+   "prev_close": 153.76
   }
  },
  "earnings": {
